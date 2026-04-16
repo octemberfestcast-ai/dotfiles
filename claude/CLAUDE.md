@@ -17,3 +17,4 @@
 - Keep responses short and direct — lead with the answer, skip preamble
 - Prefer explicit, readable code over clever one-liners
 - Don't add docstrings, comments, or error handling beyond what was asked
+- Batch multiple file writes into a single response whenever possible — minimize round-trips

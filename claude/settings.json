@@ -1,5 +1,8 @@
 {
   "permissions": {
+    "allow": [
+      "Read"
+    ],
     "deny": [
       "Bash(git push*)",
       "Bash(git push --force*)"
